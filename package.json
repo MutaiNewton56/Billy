@@ -1,0 +1,15 @@
+{
+  "name": "billyarts",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Portfolio, art commissions and photography bookings for billyarts (Billy Rotich).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
