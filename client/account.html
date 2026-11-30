@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My account — billyarts</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="app-page">
+      <div class="container" style="max-width:920px">
+        <div class="app-head">
+          <div>
+            <span class="eyebrow">My account</span>
+            <h1 id="hello">Your <em>requests</em></h1>
+            <p class="muted" id="signed-as" style="margin:.6rem 0 0"></p>
+          </div>
+          <button class="btn btn--sm" id="signout">Sign out</button>
+        </div>
+        <div id="admin-banner" hidden class="notice" style="margin-bottom:1.5rem">
+          You're signed in as Billy. <a href="/admin.html">Open the studio dashboard →</a>
+        </div>
+        <div id="list"><div class="spinner"></div></div>
+      </div>
+    </main>
+    <script type="module" src="/src/pages/account/main.js"></script>
+  </body>
+</html>

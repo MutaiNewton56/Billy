@@ -1,15 +1,15 @@
 {
   "name": "billyarts",
   "private": true,
-  "version": "1.0.0",
-  "type": "module",
-  "description": "Portfolio, art commissions and photography bookings for billyarts (Billy Rotich).",
+  "version": "2.0.0",
+  "description": "billyarts: website, client accounts and studio dashboard for Billy Rotich.",
+  "workspaces": [
+    "client"
+  ],
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "devDependencies": {
-    "vite": "^6.0.0"
+    "dev": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "preview": "npm run preview -w client",
+    "db:bundle": "node server/scripts/build-setup-sql.mjs"
   }
 }

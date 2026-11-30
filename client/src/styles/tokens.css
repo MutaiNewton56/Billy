@@ -1,0 +1,32 @@
+/* ==========================================================================
+   Design tokens: brand colours, fonts, spacing. Change the look here.
+   (Variable names --bone/--brass are historical: bone = text, brass = accent.)
+   ========================================================================== */
+
+:root {
+  /* Brand: billyarts logo — black, white, signal yellow */
+  --ink: #050505;
+  --ink-2: #0c0c0c;
+  --ink-3: #141414;
+  --ink-4: #1f1f1f;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-2: rgba(255, 255, 255, 0.18);
+  --bone: #ffffff;
+  --bone-2: #d2d2d2;
+  --muted: #8f8f8f;
+  --brass: #fbbd07;   /* logo yellow */
+  --brass-2: #ffc928;
+  --brass-ink: #0a0a0a;
+  --danger: #e0816b;
+  --ok: #9cc19a;
+
+  --display: 'Exo 2', 'Manrope', system-ui, sans-serif;
+  --sans: 'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 4px;
+  --radius-lg: 12px;
+  --pad: clamp(1.25rem, 4vw, 3.5rem);
+  --max: 1360px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 84px;
+}

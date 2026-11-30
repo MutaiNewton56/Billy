@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing: Drawings, Weddings &amp; Photo Sessions — billyarts</title>
+    <meta name="description" content="billyarts price list: hand-drawn portraits from KSh 5,000, outdoor photo sessions from KSh 5,000 and wedding packages from KSh 50,000. Nairobi, Kenya." />
+    <meta property="og:title" content="billyarts pricing" />
+    <meta property="og:image" content="/images/wedding-walk.jpg" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div>
+            <span class="eyebrow reveal">Pricing</span>
+            <h1 class="display">
+              <span class="line"><span style="--d:.1s">Clear prices.</span></span>
+              <span class="line"><span style="--d:.2s"><em>No surprises.</em></span></span>
+            </h1>
+            <p class="lead reveal" style="--d:.3s">Hand-drawn portraits, outdoor photo sessions and full wedding coverage. Pick what fits, then request it in a couple of minutes.</p>
+            <nav class="price-jump reveal" style="--d:.4s" aria-label="Jump to">
+              <a href="#drawings">Drawings</a><a href="#weddings">Weddings</a><a href="#sessions">Photo sessions</a>
+            </nav>
+          </div>
+          <figure class="thumb reveal-img" style="--d:.3s"><img src="/images/wedding-walk-sm.jpg" alt="A bride walked down the aisle at a wedding photographed by Billy" /></figure>
+        </div>
+      </section>
+
+      <!-- Drawings -->
+      <section class="section section--tight" id="drawings">
+        <div class="container price-art">
+          <div>
+            <span class="eyebrow reveal">01 — Hand-drawn portraits</span>
+            <h2 class="h2 reveal" style="--d:.1s">Drawings,<br />by <em>size.</em></h2>
+            <p class="reveal muted" style="--d:.15s;max-width:28rem">Graphite and charcoal realism. Prices depend on paper size and how many people are in the drawing. Tap a price to start your request.</p>
+            <ul class="perks reveal" style="--d:.2s" id="art-terms"></ul>
+            <a href="/commission.html" class="btn btn--brass reveal" style="--d:.25s">Commission a drawing <span class="arrow">→</span></a>
+          </div>
+          <div class="price-table reveal" style="--d:.1s" id="art-table"></div>
+        </div>
+      </section>
+
+      <!-- Weddings -->
+      <section class="section section--tight" id="weddings" style="background:var(--ink-2)">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow reveal">02 — Wedding coverage</span>
+              <h2 class="h2 reveal" style="--d:.1s">Your whole day,<br /><em>photographed &amp; filmed.</em></h2>
+            </div>
+            <p class="muted reveal" style="max-width:22rem;margin:0">Photo and video teams, edited online gallery, reels and documentary film. Full-day coverage until 6:30 pm.</p>
+          </div>
+          <div class="packages" id="wedding-packages"></div>
+
+          <div class="addons reveal">
+            <h3 class="h3">Add-ons</h3>
+            <div class="addon-list" id="addons"></div>
+          </div>
+
+          <div class="terms reveal">
+            <h3 class="h3">How payment works <span class="muted" style="font-size:.6em;font-family:var(--sans);font-weight:500">for weddings</span></h3>
+            <div class="terms-bar" id="terms-bar"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sessions -->
+      <section class="section section--tight" id="sessions">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow reveal">03 — Outdoor photo sessions</span>
+              <h2 class="h2 reveal" style="--d:.1s">Portraits, couples,<br /><em>family &amp; ceremonies.</em></h2>
+            </div>
+            <a href="/booking.html" class="btn reveal">Book a session <span class="arrow">→</span></a>
+          </div>
+          <div class="session-banner reveal-img"><img src="/images/outdoor-blue.jpg" alt="Bridal party in royal blue at an outdoor shoot by Billy" loading="lazy" /></div>
+          <div class="sessions" id="sessions-grid"></div>
+
+          <div class="notes reveal">
+            <h3 class="h3">Good to know</h3>
+            <ul id="photo-notes"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/pages/pricing/main.js"></script>
+  </body>
+</html>

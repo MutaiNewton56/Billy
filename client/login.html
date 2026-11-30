@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in — billyarts</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#050505" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="auth-wrap">
+      <div class="auth-card">
+        <a href="/"><img src="/logo-480.png" alt="Billy Arts" class="logo-big" width="480" height="166" /></a>
+
+        <!-- Step 1: email -->
+        <section id="step-email">
+          <h1>Sign in</h1>
+          <p>Track your commission or booking, see quotes and progress photos, and message Billy. No password needed.</p>
+          <form id="email-form" class="card pad" novalidate>
+            <label class="app-label" for="email">Your email</label>
+            <input class="app-input" id="email" type="email" autocomplete="email" placeholder="The email you used on your request" required />
+            <button class="btn btn--brass" type="submit" id="send-btn">Email me a sign-in link <span class="arrow">→</span></button>
+            <div class="form-error" id="email-error"></div>
+          </form>
+        </section>
+
+        <!-- Step 2: check inbox -->
+        <section id="step-check" hidden>
+          <h1>Check your inbox</h1>
+          <p>We sent a sign-in link to <b id="sent-to"></b>. Open it on this device to continue.</p>
+          <form id="code-form" class="card pad" novalidate>
+            <label class="app-label" for="code">Or type the 6-digit code from the email</label>
+            <input class="app-input code-input" id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••" />
+            <button class="btn btn--brass" type="submit">Sign in</button>
+            <div class="form-error" id="code-error"></div>
+          </form>
+          <p class="small">Didn't get it? Check spam, or <button type="button" id="resend">send again</button> · <button type="button" id="change">use another email</button></p>
+        </section>
+
+        <div class="notice" id="not-configured" hidden style="margin-top:1.5rem;text-align:left">
+          Accounts aren't switched on yet. Add your Supabase keys to <code>.env</code> (see the README).
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/pages/login/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Studio — billyarts</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="billyarts" />
+    <link rel="icon" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="studio">
+      <aside class="studio-side">
+        <a class="brand" href="#overview"><img src="/logo-480.png" alt="Billy Arts" /><span>Studio</span></a>
+        <nav id="side-tabs"></nav>
+        <div class="foot">
+          <a class="tab" href="/" target="_blank">View website ↗</a>
+          <button class="tab" id="signout" style="background:none;border:0;text-align:left">Sign out</button>
+        </div>
+      </aside>
+
+      <div>
+        <div class="studio-mobilebar">
+          <img src="/logo-480.png" alt="Billy Arts" />
+          <div style="display:flex;gap:.5rem">
+            <a class="btn btn--sm" href="/" target="_blank">Site ↗</a>
+            <button class="btn btn--sm" id="signout-m">Sign out</button>
+          </div>
+        </div>
+        <main class="studio-main" id="view"><div class="spinner"></div></main>
+      </div>
+    </div>
+
+    <nav class="studio-tabs" id="bottom-tabs"></nav>
+
+    <div class="drawer-bg" id="drawer-bg"></div>
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Request details"></aside>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="module" src="/src/pages/admin/main.js"></script>
+  </body>
+</html>
